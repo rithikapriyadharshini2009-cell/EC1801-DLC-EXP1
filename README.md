@@ -1,6 +1,8 @@
 # EC1801-DLC-EXP1
 ### EXPERIMENT 1 
 ### MINIMIZATION AND IMPLEMENTATION OF BOOLEAN FUNCTION
+## Date: 
+## Name: RITHIKA PRIYADHARSHINI M
 ## Aim
 To minimize and implement a Boolean function using logic gates and verify the functionality using Synopsys VCS and DVE.
 ## Software Required
@@ -84,6 +86,7 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
+[EXPT1.docx](https://github.com/user-attachments/files/36208169/EXPT1.docx)
 
 
 
