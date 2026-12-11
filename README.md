@@ -86,7 +86,8 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
-[EXPT1.docx](https://github.com/user-attachments/files/36208169/EXPT1.docx)
+<img width="1600" height="833" alt="WhatsApp Image 2026-12-10 at 8 22 31 PM" src="https://github.com/user-attachments/assets/7160e065-531e-4241-9ce9-c5669e8999bb" />
+
 
 
 
